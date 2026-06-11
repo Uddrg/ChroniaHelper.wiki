@@ -1,7 +1,6 @@
 Hello guys, Chronia Helper now provides several Decal Registries for the mappers to utilize.
 
-To make it simple, I'll give the xml format here directly while introducing the features:
-
+# chronia.color
 ```xml
 <chronia.color tag="tagName"/>
 ```
@@ -22,24 +21,28 @@ Do notice that not all these values need to be set, if the session values don't 
 
 After set, the decal will be tinted to the color
 
+# chronia.sessionColor
 ```xml
-<chronia.sessioncolor r="counterName" g="counterName" b="counterName" a="sliderName"/>
+<chronia.sessionColor r="counterName" g="counterName" b="counterName" a="sliderName"/>
 ```
 
 Just like Chronia Color above, but instead, this uses counter and sliders, and the color does not store in the session.
 
+# chronia.sessionPosition
 ```xml
-<chronia.sessionposition x="sliderName" y="sliderName"/>
+<chronia.sessionPosition x="sliderName" y="sliderName"/>
 ```
 
 Sets the decal position through slider values
 
+# chronia.sessionScale
 ```xml
-<chronia.sessionscale x="sliderName" y="sliderName"/>
+<chronia.sessionScale x="sliderName" y="sliderName"/>
 ```
 
 Sets the decal scale through slider values
 
+# chronia.frameIndexFlag
 ```xml
 <chronia.frameIndexFlag indexes="integers" flags="flag names"/>
 ```
@@ -52,6 +55,7 @@ Using the example mentioned above, the new animation sequence consists of 20 fra
 
 So if I set up `<chronia.frameIndexFlag indexes="3,4,5" flags="flagM"/>`, flagM will be active when the animation is playing frame 3 (texture 0), frame 4 (texture 0) and frame 5 (texture 0).
 
+# chronia.textureIndexFlag
 ```xml
 <chronia.textureIndexFlag indexes="integers" flags="flag names"/>
 ```
