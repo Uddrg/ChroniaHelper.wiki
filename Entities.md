@@ -408,7 +408,7 @@ There are also supports for multiple assignments and variable declaration, check
 
 An entity that basically works as a decal, allowing mappers to write commands to it to execute, the supported commands should follow these rules.
 
-The commands option should look like this:
+The commands should be looking like this:
 
 ```
 command1,param1,param2,...;command2,param1,param2,...;command3...
@@ -416,9 +416,9 @@ command1,param1,param2,...;command2,param1,param2,...;command3...
 
 (A list of commands separated by ";")
 
-The commands include:
+## Commands
 
-## set_flag
+### set_flag
 
 ```
 set_flag, (bool) state, (bool) inverted
@@ -426,7 +426,7 @@ set_flag, (bool) state, (bool) inverted
 
 set flag in game
 
-## play
+### play
 
 ```
 play, (string) animation id
@@ -434,7 +434,7 @@ play, (string) animation id
 
 play certain sprite loaded from Sprites.xml
 
-## flag_play
+### flag_play
 
 ```
 flag_play, (string) flag, (string) animation id, (bool) inverted flag
@@ -442,13 +442,13 @@ flag_play, (string) flag, (string) animation id, (bool) inverted flag
 
 flag controlled version of `play`
 
-## wait
+### wait
 
 ```
 wait, (float) time
 ```
 
-## wait_flag
+### wait_flag
 
 ```
 wait_flag, (string) flag name, (bool) invert flag
@@ -456,7 +456,7 @@ wait_flag, (string) flag name, (bool) invert flag
 
 waiting for certain flag before moving on to the next command
 
-## move
+### move
 
 ```
 move, (float) delta X, (float) delta Y, (float) move time, ease
@@ -464,15 +464,15 @@ move, (float) delta X, (float) delta Y, (float) move time, ease
 
 move the entity to the relative position
 
-## light_move
+### light_move
 
 the parameters are the same as `move` - move the entity light to the relative position
 
-## bloom_move
+### bloom_move
 
 the parameters are the same as `move` - move the entity bloom point to the relative position
 
-## move_to
+### move_to
 
 ```
 move_to, (float) target X, (float) target Y, (float) move time, ease
@@ -480,15 +480,15 @@ move_to, (float) target X, (float) target Y, (float) move time, ease
 
 move the entity to the target position
 
-## light_moveto
+### light_moveto
 
 the parameters are the same as `move_to` - move the entity bloom point to the target position
 
-## bloom_moveto
+### bloom_moveto
 
 the parameters are the same as `move_to` - move the entity bloom point to the target position
 
-## move_around
+### move_around
 
 ```
 move_around, (float) around circle center delta X, (float) around circle center delta Y, (float) delta angle, (float) spinning time, ease
@@ -496,15 +496,15 @@ move_around, (float) around circle center delta X, (float) around circle center 
 
 the entity will move around the center that's (dX, dY) away from the entity position like a planet for a certain amount of angle
 
-## light_movearound
+### light_movearound
 
 the parameters are the same as `move_around` - the entity light will move around the center that's (dX, dY) away from the entity position like a planet for a certain amount of angle
 
-## bloom_movearound
+### bloom_movearound
 
 the parameters are the same as `move_around` - the entity bloom point will move around the center that's (dX, dY) away from the entity position like a planet for a certain amount of angle
 
-## alpha
+### alpha
 
 ```
 alpha, (float) alpha, (float) changing time, ease
@@ -512,7 +512,7 @@ alpha, (float) alpha, (float) changing time, ease
 
 changing the sprite alpha
 
-## color
+### color
 
 ```
 color, (HEX) color, (float) changing time, ease
@@ -520,7 +520,7 @@ color, (HEX) color, (float) changing time, ease
 
 changing the sprite tint color
 
-## scale
+### scale
 
 ```
 scale, (float) scale X, (float) scale Y, (float) changing time, ease
@@ -528,7 +528,7 @@ scale, (float) scale X, (float) scale Y, (float) changing time, ease
 
 changing the sprite scale
 
-## rotate
+### rotate
 
 ```
 rotate, (float) delta angle, (float) rotate time, ease, (bool) is this angle a delta angle
@@ -536,7 +536,7 @@ rotate, (float) delta angle, (float) rotate time, ease, (bool) is this angle a d
 
 rotate the sprite to a certain angle or rotate the sprite for certain angle
 
-## depth
+### depth
 
 ```
 depth, (int) depth, (float) changing time, ease
@@ -544,7 +544,7 @@ depth, (int) depth, (float) changing time, ease
 
 changing the depth of the entity
 
-## repeat
+### repeat
 
 ```
 repeat, (int) repeat from command index, (string) repeat override flag
@@ -552,7 +552,7 @@ repeat, (int) repeat from command index, (string) repeat override flag
 
 repeat the commands from the certain index until the override flag is set true
 
-## origin
+### origin
 
 ```
 origin, (float) origin X, (float) origin Y, (float) changing time, ease
@@ -560,7 +560,7 @@ origin, (float) origin X, (float) origin Y, (float) changing time, ease
 
 justifying the sprite origin
 
-## rate
+### rate
 
 ```
 rate, (float) animation rate, (float) changing time, ease
@@ -568,7 +568,7 @@ rate, (float) animation rate, (float) changing time, ease
 
 changing the sprite animation rate
 
-## ignore
+### ignore
 
 ```
 ignore, (string) ignore flag, (bool) inverted flag, (int[]) indexes
@@ -576,7 +576,7 @@ ignore, (string) ignore flag, (bool) inverted flag, (int[]) indexes
 
 ignore certain command indexes unless the flag condition is met
 
-## sound
+### sound
 
 ```
 sound, (string) event name
@@ -584,7 +584,7 @@ sound, (string) event name
 
 play sound
 
-## music
+### music
 
 ```
 music, (string) event name
@@ -592,7 +592,7 @@ music, (string) event name
 
 changing the map music
 
-## hitbox
+### hitbox
 
 ```
 hitbox, (float) width, (float) height, (float) X, (float) Y
@@ -600,7 +600,7 @@ hitbox, (float) width, (float) height, (float) X, (float) Y
 
 setting up the hitbox for this entity
 
-## light
+### light
 
 ```
 light, (HEX) color, (float) alpha, (int) start fade distance, (int) end fade distance, (float) changing time, ease
@@ -608,7 +608,7 @@ light, (HEX) color, (float) alpha, (int) start fade distance, (int) end fade dis
 
 setting up the entity light parameters
 
-## bloom
+### bloom
 
 ```
 bloom, (float) alpha, (int) radius, (float) changing time, ease
@@ -616,13 +616,13 @@ bloom, (float) alpha, (int) radius, (float) changing time, ease
 
 setting up the entity bloom point parameters
 
-## parallax
+### parallax
 
 ```
 parallax, (float) parallax, (float) change time, ease
 ```
 
-## render_position_inroom
+### render_position_inroom
 
 ```
 render_position_inroom, (float) posX in room, (float) posY in room, (float) change time, ease
@@ -630,7 +630,7 @@ render_position_inroom, (float) posX in room, (float) posY in room, (float) chan
 
 when parallax is set to zero, this will be the static position of the entity
 
-## camera_offset
+### camera_offset
 
 ```
 camera_offset, (float) offset X, (float) offset Y, (float) change time, ease
@@ -638,7 +638,7 @@ camera_offset, (float) offset X, (float) offset Y, (float) change time, ease
 
 changing the level camera offset
 
-## solid
+### solid
 
 ```
 solid, (float) X from center, (float) Y from center, (float) width, (float) height, (bool) safe
@@ -646,7 +646,7 @@ solid, (float) X from center, (float) Y from center, (float) width, (float) heig
 
 adjusting the rectangle solid of the entity, allowing it to be collided by the player
 
-## speed
+### speed
 
 ```
 speed, speedX, speedY, (accX, accY, accX of accX, accY of accY ... )
@@ -654,31 +654,31 @@ speed, speedX, speedY, (accX, accY, accX of accX, accY of accY ... )
 
 setup a basic speed or acceleration array for the entity
 
-## camera_zoom
+### camera_zoom
 
 ```
 camera_zoom, (float) zoom, (float)changeTime, ease
 ```
 
-## disable_movement
+### disable_movement
 
 ```
 disable_movement, (bool) active
 ```
 
-## kill_player
+### kill_player
 
 ```
 kill_player
 ```
 
-## random_flag
+### random_flag
 
 ```
 random_flag, flag1, (flag2, flag3, ...)
 ```
 
-## passby
+### passby
 
 ```
 passby (function name)
