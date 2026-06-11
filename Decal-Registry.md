@@ -47,13 +47,13 @@ Sets the decal scale through slider values
 <chronia.frameIndexFlag indexes="integers" flags="flag names"/>
 ```
 
-So, there is a basic Decal Registry from vanilla named `frames`, it'll set up the frames by its sequence like `0*20, 1-3, 4, 6`.
+So, there is a basic Decal Registry from vanilla named `animation`, it allows mappers to set up the animation frames by setting up a sequence like `0*20, 1-3, 4, 6`.
 
 This registry will set up a flag when certain frame is match.
 
-Using the example mentioned above, the new animation sequence consists of 20 frames of texture 0, and texture 1 to texture 3, then texture 4 and texture 6, that'd be 25 frames in total.
+Using the example mentioned above, the new animation sequence consists of 20 frames of texture 0 (xxx0.png), and texture 1 (xxx01.png) to texture 3 (xxx03.png), then texture 4 (xxx04.png) and texture 6 (xxx06.png), that'd be 25 frames in total.
 
-So if I set up `<chronia.frameIndexFlag indexes="3,4,5" flags="flagM"/>`, flagM will be active when the animation is playing frame 3 (texture 0), frame 4 (texture 0) and frame 5 (texture 0).
+So if I set up `<chronia.frameIndexFlag indexes="3,4,5" flags="flagM"/>`, `flagM` will be active when the animation is playing frame 3 (which is the 4th item in the animation sequence, using texture 0), frame 4 (which is the 5th item in the animation sequence, using texture 0) and frame 5 (which is the 6th item in the animation sequence, using texture 0).
 
 # chronia.textureIndexFlag
 ```xml
@@ -64,4 +64,4 @@ This registry is similar to the one above, but instead, it reads the texture ind
 
 Using the same example as above, you should know that no matter it's frame 0 or frame 19, they're all using the same texture, the Texture 0, because the frames are defined like this, the first 20 frames using the Texture 0, so 0 is the texture index of this decal.
 
-Therefore, if I set up `<chronia.frameIndexFlag indexes="3,4" flags="flagN"/>`, flagN will be active when the animation is playing frame 22 (Texture 3) and frame 23 (Texture 4).
+Therefore, if I set up `<chronia.frameIndexFlag indexes="3,4" flags="flagN"/>`, flagN will be active when the animation is playing frame 22 (which is the 23rd item in the animation sequence, using Texture 3) and frame 23 (which is the 24th item in the animation sequence, using Texture 4).
