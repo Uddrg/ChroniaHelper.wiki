@@ -15,7 +15,7 @@ To define a ChroniaColor through session values, based on the same tag, the rela
 
 `ChroniaHelper_ChroniaColor_tagName_B` (counter ranging 0 to 255)
 
-`ChroniaHelper_ChroniaColor_tagName_A` (slider ranging 0 to 255)
+`ChroniaHelper_ChroniaColor_tagName_A` (slider ranging 0 to 1)
 
 Do notice that not all these values need to be set, if the session values don't exist, they'll be set to default as Color White (RGBA = 255, 255, 255, 1)
 
