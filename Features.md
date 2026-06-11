@@ -1,3 +1,5 @@
+# Custom 'Climb' text
+
 Now with ChroniaHelper, you can customize your "Climb" text on the chapter panel by doing as follows:
 
 Say, you placed your map bin file in `Maps/MyName/MyMap/somename.bin`, and maybe you have `somename-B.bin`, or `somename-C.bin` etc.
