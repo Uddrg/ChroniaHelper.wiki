@@ -4,48 +4,6 @@ Thanks to [Yocto](https://gamebanana.com/members/3170382), the helper is fully e
 
 > If you wanna **request a tooltip** for certain tools or something (usually I'd provide them but sometimes I might forget), you can also tell me by addressing an issue or DM me on Discord @under__dragon
 
-## Commands
-
-### chronia_fullcheat
-
-Enable Variant Mode and Cheat Mode for a save
-
-```
-chronia_fullcheat
-```
-
-### chronia_get_keyboard_password_hash
-
-Try getting the encrypted password for PasswordKeyboard
-
-```
-chronia_get_keyboard_password_hash [string: keyboard tag] [string: password] (bool: caseSensitive)
-```
-
-### chronia_get_password_hash
-
-Try getting the encrypted keyboard-tag-combined password for PasswordKeyboard
-
-```
-chronia_get_password_hash [string: keyboard-tag-combined password] (bool: caseSensitive)
-```
-
-### chronia_flag
-
-Set up a ChroniaHelper flag
-
-```
-chronia_flag [string: flag] (bool: state) (bool: global) (bool: temporary)
-```
-
-### chronia_flag_per_room
-
-Set up a flag that only works in one room
-
-```
-chronia_flag_per_room [string: flag] (bool: state)
-```
-
 ## Migration from TeraHelper
 
 [TeraHelper](https://gamebanana.com/mods/481388) is an excellent helper that gives some entities their tera types so players can interact with them as if they're in an RPG game, and the tera types are strictly based on Pokemon setups, which is pretty well-known.
