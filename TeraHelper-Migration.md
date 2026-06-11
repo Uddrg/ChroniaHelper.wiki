@@ -10,7 +10,9 @@ Instead of the original 18 tera types, I only kept 5 of them, which is
 
 **Fire, Water, Grass, Normal and Ghost.**
 
-### These attacks will be greatly effective:
+***
+
+These attacks will be greatly effective:
 
 Fire to Grass,
 
@@ -18,7 +20,9 @@ Water to Fire,
 
 Grass to Water,
 
-### These attacks will be normal:
+***
+
+These attacks will be normal:
 
 Any to Normal, vice versa
 
@@ -28,7 +32,9 @@ Water to Water,
 
 Grass to Grass,
 
-### These attacks will be not so effective:
+***
+
+These attacks will be not so effective:
 
 Fire to Water,
 
@@ -36,6 +42,8 @@ Water to Grass,
 
 Grass to Fire,
 
-### These attacks won't work:
+***
+
+These attacks won't work:
 
 Any to Ghost, vice versa
