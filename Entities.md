@@ -407,6 +407,8 @@ There are also supports for multiple assignments and variable declaration, check
 # Sprite Entity
 
 An entity that basically works as a decal, while executing commands, if you ever used a Lua Cutscene, you can imagine this is an entity that can be used as decals with cutscenes.
+
+## Set up
 To set up a Sprite Entity, you only need to import your animations or textures into your Sprites.xml using a standard animation syntax:
 
 ```xml
@@ -418,6 +420,8 @@ To set up a Sprite Entity, you only need to import your animations or textures i
 
 That’s it! You’re all set, now just enter the editor, place a Sprite Entity and put your `yourSpriteName` into the Sprite Entity XML field, that’ll tell the entity that it’s using this set of XML textures.
 
+## Commands
+
 Apart from being just a normal decal, the Sprite Entity allows mappers to write commands to it to execute, the supported commands should follow these rules.
 
 The commands should be looking like this:
@@ -427,8 +431,6 @@ command1,param1,param2,...;command2,param1,param2,...;command3...
 ```
 
 (A list of commands separated by ";")
-
-## Commands
 
 ### set_flag
 
