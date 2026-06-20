@@ -276,6 +276,11 @@ As helper built-in features, it also comes with:
 
 **Flag Button** supporting password lock
 
+# Pettable Cat (require HonlyHelper)
+
+The original pettable cat in Honly Helper supports petter customizations, but the cat itself is not reskinnable.
+So this version gives more customizable options by allowing the setups of cat skin.
+
 # Platform Line Controller
 
 In case you missed it, but the track color of the entity Platform (or Moving Platform, or Sinking Platform) is not customizable in vanilla, as well as some other helpers, so this is a small controller by request made to customize the depth and track color of the Platforms
@@ -327,6 +332,11 @@ When you change certain flags in a room, you can immediately reset them when you
 # Reskinnable Kevin
 
 We should probably know that in vanilla, the Kevin has a large large face, although the face itself can be modified, but the base color isn't really changeable, so... Here it is, a Kevin fully customizable.
+
+# Reversed Gravity Jelly
+
+This entity is ported from Strawberry Jam Collab codes as per requested.
+The entity is used in the SJ map Ethereal Ascension known as Sky Lantern. Which, when thrown out, it goes in the trail of an opposite curve from the vanilla jellyfish. This entity provided 4 speeds under different scenarios for customizations.
 
 # Room Tag Creator
 
