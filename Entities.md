@@ -276,10 +276,10 @@ As helper built-in features, it also comes with:
 
 **Flag Button** supporting password lock
 
-# Pettable Cat (require HonlyHelper)
+# Pettable Fox (require HonlyHelper)
 
 The original pettable cat in Honly Helper supports petter customizations, but the cat itself is not reskinnable.
-So this version gives more customizable options by allowing the setups of cat skin.
+So this version gives more customizable options by allowing the setups of cat skin, and changed the default to a little cute fox (credits. zXnder).
 
 # Platform Line Controller
 
