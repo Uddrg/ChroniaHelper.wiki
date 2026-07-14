@@ -65,3 +65,10 @@ This registry is similar to the one above, but instead, it reads the texture ind
 Using the same example as above, you should know that no matter it's frame 0 or frame 19, they're all using the same texture, the Texture 0, because the frames are defined like this, the first 20 frames using the Texture 0, so 0 is the texture index of this decal.
 
 Therefore, if I set up `<chronia.frameIndexFlag indexes="3,4" flags="flagN"/>`, flagN will be active when the animation is playing frame 22 (which is the 23rd item in the animation sequence, using Texture 3) and frame 23 (which is the 24th item in the animation sequence, using Texture 4).
+
+# chronia.parallaxStatic
+```xml
+<chronia.parallaxStatic x="float" y="float"/>
+```
+
+If you ever tried including a parallax decal registry, you'll notice that the decal will be forced to the middle of the screen when the value is set to -1, so~ as per requested, this decal registry is added to change this static position.
