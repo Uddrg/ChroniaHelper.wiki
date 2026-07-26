@@ -34,7 +34,7 @@ After placing the files correctly, now we'll introduce the features, which is th
 ### FPS
 Defines how fast the animation should play
 Format: `FPS: integer`
-```yaml
+```YAML
 FPS: 12
 ```
 
@@ -42,35 +42,35 @@ FPS: 12
 This may require some basic knowledge of XML format, cause this format is exactly the same as XML `frames` parameter
 Which defines how the animation should be played
 Format: `Frames: animation sequence`
-```
+```YAML
 Frames: 0-2,3*6,5,3,2,0
 ```
 
 ### Trigger Flag
 If this parameter is included, the styleground will no longer play automatically when placed, instead it only plays when certain flag is active
 Format: `TriggerFlag: flag name`
-```
+```YAML
 TriggerFlag: playFlag
 ```
 
 ### Reset Flag
 ResetFlag, once the flag is triggered, the parallax will immediately reset to the Reset Frame, if not set, the default Reset Frame is 0
 Format: `ResetFlag: flag name`
-```
+```YAML
 ResetFlag: resetFlag
 ```
 
 ### Reset Frame
 ResetFrame, the frame index that the parallax should reset to, by default 0
 Format: `ResetFrame: integer`
-```
+```YAML
 ResetFrame: 0
 ```
 
 ### Play Once
 PlayOnce, whether the parallax should stop playing after the parallax reached the last frame of the animation
 Format: `PlayOnce: bool`
-```
+```YAML
 PlayOnce: true
 ```
 
@@ -78,14 +78,14 @@ PlayOnce: true
 SpeedSlider, using a slider in-game to control the parallax play speed, unlike the `FPS` one above, this one is doesn't change the basis play speed of the animation, this one is more for in-game tweaks
 Note that the SpeedSlider is a modification value **based on 1**, for example, if the speedSlider has a value of 0.5, then the animation speed would be 0.5 + 1 == 1.5
 Format: `SpeedSlider: slider name`
-```
+```YAML
 SpeedSlider: bgSpeed
 ```
 
 ### Alpha Expression
 AlphaExpression, an expression built-in ChroniaHelper that uses sliders and flags to calculate mathmetical results
 Format: `AlphaExpression: ChroniaHelper Math Expression`
-```
+```YAML
 AlphaExpression: 1-bgAlpha
 ```
 
@@ -93,7 +93,7 @@ AlphaExpression: 1-bgAlpha
 TextureIndexFlag, enables specific flags when the animation is using the certain index of the textures
 Note that this value only cares about which frame of the textures you're using, so even if you set up an animation like "0*30, 1-4, 7", the original "xxx01.png" will still be indexed as 1 in here
 Format: `TextureIndexFlag: a list of expressions`
-```
+```YAML
 TextureIndexFlag:
   - 0, 1, 2; FirstFlagAlt
   - 3, 4, 5; SecondFlagAlt, ThirdFlagAlt
@@ -103,7 +103,7 @@ TextureIndexFlag:
 OverrideFrameCounter, if the content is not empty, the frame of the parallax will be forced to that specific frame which equals to the value of the setup counter
 Format: `OverrideFrameCounter: counter name`
 *WARNING: USE THIS WITH CAUTION*
-```
+```YAML
 OverrideFrameCounter: overrideCounterA
 ```
 
@@ -111,7 +111,7 @@ OverrideFrameCounter: overrideCounterA
 OverrideTextureCounter, if the content is not empty, the frame of the parallax will be forced to that specific frame which uses the texture index that equals to the value of the setup counter
 Format: `OverrideTextureCounter: counter name`
 *WARNING: USE THIS WITH CAUTION*
-```
+```YAML
 OverrideTextureCounter: overrideCounterB
 ```
 
@@ -119,7 +119,7 @@ OverrideTextureCounter: overrideCounterB
 
 If your meta.yaml file is written correctly, it should be looking like something like this:
 
-```
+```YAML
 FPS: 12
 TriggerFlag: playFlag
 PlayOnce: true
