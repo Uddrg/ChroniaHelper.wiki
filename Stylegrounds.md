@@ -114,3 +114,18 @@ Format: `OverrideTextureCounter: counter name`
 ```
 OverrideTextureCounter: overrideCounterB
 ```
+
+## Finishing Up
+
+If your meta.yaml file is written correctly, it should be looking like something like this:
+
+```
+FPS: 12
+TriggerFlag: playFlag
+PlayOnce: true
+TextureIndexFlag:
+  - 0, 1, 2; FirstFlagAlt
+  - 3, 4, 5; SecondFlagAlt, ThirdFlagAlt
+OverrideTextureCounter: overrideCounterB
+...
+```
