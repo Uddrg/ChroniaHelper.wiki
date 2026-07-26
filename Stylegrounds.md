@@ -34,7 +34,7 @@ After placing the files correctly, now we'll introduce the features, which is th
 ### FPS
 Defines how fast the animation should play
 Format: `FPS: integer`
-```
+```yaml
 FPS: 12
 ```
 
