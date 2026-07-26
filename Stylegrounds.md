@@ -12,21 +12,33 @@ Inspired by Dream Overdose from Esoterica Contest, now we introduce a particle s
 
 # Modified Animated Parallax
 
-So, I'm sure most of you have used Maddie's Animated Parallax in your map, or at least you have heard of it in some way, so after discussing with Maddie, I made an alternate version with more interesting customizations, which I'll introduce below:
+So, I'm sure most of you have used Maddie's Animated Parallax in your map, or at least you have heard of it in some way, so after discussing with Maddie, I made an alternate version with more interesting customizations, which I'll introduce below
+
+## Setup
 
 Generally, if you wanna use features from **Maddie's Helping Hand**, you need to place your file in **bgs/MaxHelpingHand/animatedParallax** folder.
 But to use ChroniaHelper's Modified Animated Parallax, the files must be placed in **bgs/ChroniaHelper/modifiedParallax** folder instead, so that it works separatedly from Maddie's for feature sandboxing concerns.
 
-After placing the files correctly, now we'll introduce the features!
+After putting your styleground files in the correct folder, now create a `.meta.yaml` file that has the same name as your styleground file, for example:
+I placed a series of animations like **bg00.png, bg01.png, bg02.png ...** here in **bgs/ChroniaHelper/modifiedParallax/UnderDragon/DragonMap** folder
+Then the file name is, without number suffix, **bg**
+So I need to create a new file named **bg.meta.yaml** just beside the animations:
+bgs/ChroniaHelper/modifiedParallax/UnderDragon/DragonMap/bg.meta.yaml
 
-## FPS
+And we're set!
+
+After placing the files correctly, now we'll introduce the features, which is the things to write into that meta file
+
+## meta.yaml features
+
+### FPS
 Defines how fast the animation should play
 Format: `FPS: integer`
 ```
 FPS: 12
 ```
 
-## Frames
+### Frames
 This may require some basic knowledge of XML format, cause this format is exactly the same as XML `frames` parameter
 Which defines how the animation should be played
 Format: `Frames: animation sequence`
@@ -34,35 +46,35 @@ Format: `Frames: animation sequence`
 Frames: 0-2,3*6,5,3,2,0
 ```
 
-## Trigger Flag
+### Trigger Flag
 If this parameter is included, the styleground will no longer play automatically when placed, instead it only plays when certain flag is active
 Format: `TriggerFlag: flag name`
 ```
 TriggerFlag: playFlag
 ```
 
-## Reset Flag
+### Reset Flag
 ResetFlag, once the flag is triggered, the parallax will immediately reset to the Reset Frame, if not set, the default Reset Frame is 0
 Format: `ResetFlag: flag name`
 ```
 ResetFlag: resetFlag
 ```
 
-## Reset Frame
+### Reset Frame
 ResetFrame, the frame index that the parallax should reset to, by default 0
 Format: `ResetFrame: integer`
 ```
 ResetFrame: 0
 ```
 
-## Play Once
+### Play Once
 PlayOnce, whether the parallax should stop playing after the parallax reached the last frame of the animation
 Format: `PlayOnce: bool`
 ```
 PlayOnce: true
 ```
 
-## Speed Slider
+### Speed Slider
 SpeedSlider, using a slider in-game to control the parallax play speed, unlike the `FPS` one above, this one is doesn't change the basis play speed of the animation, this one is more for in-game tweaks
 Note that the SpeedSlider is a modification value **based on 1**, for example, if the speedSlider has a value of 0.5, then the animation speed would be 0.5 + 1 == 1.5
 Format: `SpeedSlider: slider name`
@@ -70,14 +82,14 @@ Format: `SpeedSlider: slider name`
 SpeedSlider: bgSpeed
 ```
 
-## Alpha Expression
+### Alpha Expression
 AlphaExpression, an expression built-in ChroniaHelper that uses sliders and flags to calculate mathmetical results
 Format: `AlphaExpression: ChroniaHelper Math Expression`
 ```
 AlphaExpression: 1-bgAlpha
 ```
 
-## Texture Index Flag
+### Texture Index Flag
 TextureIndexFlag, enables specific flags when the animation is using the certain index of the textures
 Note that this value only cares about which frame of the textures you're using, so even if you set up an animation like "0*30, 1-4, 7", the original "xxx01.png" will still be indexed as 1 in here
 Format: `TextureIndexFlag: a list of expressions`
@@ -87,7 +99,7 @@ TextureIndexFlag:
   - 3, 4, 5; SecondFlagAlt, ThirdFlagAlt
 ```
 
-## Override Frame Counter
+### Override Frame Counter
 OverrideFrameCounter, if the content is not empty, the frame of the parallax will be forced to that specific frame which equals to the value of the setup counter
 Format: `OverrideFrameCounter: counter name`
 *WARNING: USE THIS WITH CAUTION*
@@ -95,7 +107,7 @@ Format: `OverrideFrameCounter: counter name`
 OverrideFrameCounter: overrideCounterA
 ```
 
-## Override Texture Counter
+### Override Texture Counter
 OverrideTextureCounter, if the content is not empty, the frame of the parallax will be forced to that specific frame which uses the texture index that equals to the value of the setup counter
 Format: `OverrideTextureCounter: counter name`
 *WARNING: USE THIS WITH CAUTION*
