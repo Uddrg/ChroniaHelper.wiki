@@ -21,7 +21,7 @@ But to use ChroniaHelper's Modified Animated Parallax, the files must be placed 
 
 After putting your styleground files in the correct folder, now create a `.meta.yaml` file that has the same name as your styleground file, for example:
 I placed a series of animations like **bg00.png, bg01.png, bg02.png ...** here in **bgs/ChroniaHelper/modifiedParallax/UnderDragon/DragonMap** folder
-Then the file name is, without number suffix, **bg**
+Then the file name is, without number suffix, **bg**.
 So I need to create a new file named **bg.meta.yaml** just beside the animations:
 bgs/ChroniaHelper/modifiedParallax/UnderDragon/DragonMap/bg.meta.yaml
 
@@ -32,67 +32,94 @@ After placing the files correctly, now we'll introduce the features, which is th
 ## meta.yaml features
 
 ### FPS
+
 Defines how fast the animation should play
+
 Format: `FPS: integer`
+
 ```YAML
 FPS: 12
 ```
 
 ### Frames
+
 This may require some basic knowledge of XML format, cause this format is exactly the same as XML `frames` parameter
 Which defines how the animation should be played
+
 Format: `Frames: animation sequence`
+
 ```YAML
 Frames: 0-2,3*6,5,3,2,0
 ```
 
 ### Trigger Flag
+
 If this parameter is included, the styleground will no longer play automatically when placed, instead it only plays when certain flag is active
+
 Format: `TriggerFlag: flag name`
+
 ```YAML
 TriggerFlag: playFlag
 ```
 
 ### Reset Flag
+
 ResetFlag, once the flag is triggered, the parallax will immediately reset to the Reset Frame, if not set, the default Reset Frame is 0
+
 Format: `ResetFlag: flag name`
+
 ```YAML
 ResetFlag: resetFlag
 ```
 
 ### Reset Frame
+
 ResetFrame, the frame index that the parallax should reset to, by default 0
+
 Format: `ResetFrame: integer`
+
 ```YAML
 ResetFrame: 0
 ```
 
 ### Play Once
+
 PlayOnce, whether the parallax should stop playing after the parallax reached the last frame of the animation
+
 Format: `PlayOnce: bool`
+
 ```YAML
 PlayOnce: true
 ```
 
 ### Speed Slider
+
 SpeedSlider, using a slider in-game to control the parallax play speed, unlike the `FPS` one above, this one is doesn't change the basis play speed of the animation, this one is more for in-game tweaks
 Note that the SpeedSlider is a modification value **based on 1**, for example, if the speedSlider has a value of 0.5, then the animation speed would be 0.5 + 1 == 1.5
+
 Format: `SpeedSlider: slider name`
+
 ```YAML
 SpeedSlider: bgSpeed
 ```
 
 ### Alpha Expression
+
 AlphaExpression, an expression built-in ChroniaHelper that uses sliders and flags to calculate mathmetical results
+
 Format: `AlphaExpression: ChroniaHelper Math Expression`
+
 ```YAML
 AlphaExpression: 1-bgAlpha
 ```
 
 ### Texture Index Flag
+
 TextureIndexFlag, enables specific flags when the animation is using the certain index of the textures
 Note that this value only cares about which frame of the textures you're using, so even if you set up an animation like "0*30, 1-4, 7", the original "xxx01.png" will still be indexed as 1 in here
+
 Format: `TextureIndexFlag: a list of expressions`
+
 ```YAML
 TextureIndexFlag:
   - 0, 1, 2; FirstFlagAlt
@@ -100,17 +127,25 @@ TextureIndexFlag:
 ```
 
 ### Override Frame Counter
+
 OverrideFrameCounter, if the content is not empty, the frame of the parallax will be forced to that specific frame which equals to the value of the setup counter
+
 Format: `OverrideFrameCounter: counter name`
+
 *WARNING: USE THIS WITH CAUTION*
+
 ```YAML
 OverrideFrameCounter: overrideCounterA
 ```
 
 ### Override Texture Counter
+
 OverrideTextureCounter, if the content is not empty, the frame of the parallax will be forced to that specific frame which uses the texture index that equals to the value of the setup counter
+
 Format: `OverrideTextureCounter: counter name`
+
 *WARNING: USE THIS WITH CAUTION*
+
 ```YAML
 OverrideTextureCounter: overrideCounterB
 ```
