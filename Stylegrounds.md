@@ -113,9 +113,24 @@ Format: `AlphaExpression: ChroniaHelper Math Expression`
 AlphaExpression: 1-bgAlpha
 ```
 
+### Frame Index Flag
+
+FrameIndexFlag, enables specific flags when the animation reached certain frame index from its total frames
+
+Note that this index is an absolute value, counting the processed animation frame order, which means the "Frames" setting above will affect this setting, so if you set up an animation like "0*30, 1-4, 7", there'll be 35 frames in total, and the original "xxx01.png" would be the 31st frame, equals to index 30
+
+Format: `FrameIndexFlag: a list of expressions`
+
+```YAML
+FrameIndexFlag:
+  - 0, 1, 2; FirstFlag
+  - 3, 4, 5; SecondFlag, ThirdFlag
+```
+
 ### Texture Index Flag
 
 TextureIndexFlag, enables specific flags when the animation is using the certain index of the textures
+
 Note that this value only cares about which frame of the textures you're using, so even if you set up an animation like "0*30, 1-4, 7", the original "xxx01.png" will still be indexed as 1 in here
 
 Format: `TextureIndexFlag: a list of expressions`
