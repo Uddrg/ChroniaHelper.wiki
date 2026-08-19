@@ -206,6 +206,10 @@ The supported expressions are Chronia Math Expression and Frost Helper Session E
 
 Note that there's an implemented variable "t" / "time" that defines the time since flag is active, so the functions should normally be y = f(t) and x = f(t)
 
+# Formula Converter
+
+A controller listener entity that can operate math expressions and export result to a certain slider, using a slider in-game as native timer, so that it can also be tweaked by other session value operators
+
 # Ice Floor
 
 # Input Flag Controller (require Communal Helper)
@@ -359,6 +363,12 @@ As titled, you can set up a flag by clicking your mouse!
 So I assume not all of you use trigger trigger network for comprehensive or complicated mechanics, do you?
 
 I think most of the time mappers simply wanted to activate a chain of flags according to some sort of sequence, the this is your thing!
+
+# Set Flag Logic Controller
+
+A listener entity that operates Flag Logics (supports "and" (&&), "not" (!), "or" (||), and brackets) and export result into a certain flag
+
+Think it as a continuous Flag Logic operator
 
 # Shifting Block
 
