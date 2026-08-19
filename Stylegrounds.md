@@ -165,6 +165,86 @@ Format: `OverrideTextureCounter: counter name`
 OverrideTextureCounter: overrideCounterB
 ```
 
+### Override Position
+
+OverridePosition, override position with a slider value
+
+Format: 
+```
+OverridePositionX: slider name
+OverridePositionY: slider name
+```
+
+*WARNING: USE THIS WITH CAUTION*
+
+```YAML
+OverridePositionX: overrideSliderA
+OverridePositionY: overrideSliderB
+```
+
+### Override Speed
+
+OverrideSpeed, override speed with a slider value
+
+Format:
+```
+OverrideSpeedX: slider name
+OverrideSpeedY: slider name
+```
+
+*WARNING: USE THIS WITH CAUTION*
+
+```YAML
+OverrideSpeedX: overrideSliderC
+OverrideSpeedY: overrideSliderD
+```
+
+### Delta Position
+
+Delta Position, unlike force replacing the position value above, this only gives an offset to the styleground based off its original real-time value
+
+Format:
+```
+DeltaPositionX: slider name
+DeltaPositionY: slider name
+```
+
+*WARNING: USE THIS WITH CAUTION*
+
+```YAML
+DeltaPositionX: deltaX
+DeltaPositionY: deltaY
+```
+
+### Override Scroll
+
+OverrideScrollX, OverrideScrollY, replacing the original scroll value
+
+Format:
+```
+OverrideScrollX: slider name
+OverrideScrollY: slider name
+```
+
+*WARNING: USE THIS WITH CAUTION*
+
+```YAML
+OverrideScrollX: scrollX
+OverrideScrollY: scrollY
+```
+
+### Override Scale
+
+OverrideScale, replacing the original parallax scale fix
+
+Format: `OverrideScale: a slider name or a value`
+
+*WARNING: USE THIS WITH CAUTION*
+
+```YAML
+OverrideScale: bgScale
+```
+
 ## Finishing Up
 
 If your meta.yaml file is written correctly, it should be looking like something like this:
