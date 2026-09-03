@@ -762,6 +762,12 @@ See [SorbetHelper](https://gamebanana.com/mods/344736) for more info about this 
 
 # Troll Berry
 
+# Wiggle Liner
+
+contributed by @DeepBlueBerry
+
+A decorative multi-node line entity with customizable wiggle parameters and color fading
+
 # Wind Tunnel
 
 This entity is from Factory Helper, well... What is *Activation ID*?? How about we switch them back to flag-toggled? So this entity will allow you to control the wind tunnel using flag.
