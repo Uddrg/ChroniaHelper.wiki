@@ -64,6 +64,10 @@ When a certain condition is met, either flag sequences or ChroniaHelper Math Exp
 
 # Cornerboost Block
 
+# Counter Modifier / Slider Modifier
+
+An entity that allows the player to modify counter / slider by using left or right movement buttons
+
 # Crumble Block
 
 # Custom Billboard
