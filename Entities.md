@@ -354,6 +354,18 @@ When placing it in a room, it'll collect all the room names and sort them into a
 
 Using the room tags set by Room Tag Creator, the controller is allowed to operate some basic session stuffs with it, setting up a flag, or reset a counter / slider
 
+# Sample Jump Through
+
+A sample entity for more of a personal use out of QoL mapping purposes, it's like a combined and simplified version of Sideways Jump Through from Maddie's Helping Hand, Upside Down Jump Through from Maddie's Helping Hand, and Attached Jump Through from Vortex Helper.
+
+The intended features are as below:
+
+1. The entities are combined together so that they can be placed inside Loenn more conveniently by using the rotate fast key 'R'.
+
+2. All directional jump thrus are attachable, customizable, and animate-able.
+
+3. The up / left / right directional jumpthrus are capable of triggering unstable blocks like Falling Blocks.
+
 # Set Flag/Counter/Slider Controller
 
 Mostly for my personal usages, but feel free to try it, it sets up a series of flags under a certain occasion, supports inverted flags and global flags. Or set up a series of sliders and counters to a certain value.
