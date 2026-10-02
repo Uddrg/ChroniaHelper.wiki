@@ -62,6 +62,10 @@ A controller that records data and transform them into session data of the level
 
 When a certain condition is met, either flag sequences or ChroniaHelper Math Expressions, or FrostHelper Session Expressions, the flags will be set after a certain delay
 
+# Connected Dash Block
+
+As titled, a variant of Dash Block that allows to be connected together and be broken at the same time
+
 # Cornerboost Block
 
 # Counter Modifier / Slider Modifier
