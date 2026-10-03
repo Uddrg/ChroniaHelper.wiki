@@ -236,6 +236,14 @@ The mechanic is similar to placing Timed Trigger Spikes over some sides of a blo
 
 It works as Killer Block, but when several blocks with the same attributes were connected, they would combine as one, works like AdventureHelper
 
+## Killer Wall
+
+As requested, I included a new entity that can blend in with the nearby walls while maintaining its Killer Block features
+
+# Holdable Flag Controller
+
+Once placed in a room, a flag will be set according to the holdable entity the player is holding
+
 # HUD Controller
 
 ChroniaHelper contains a loads of HUDs now, which can be seen in the options, but what if the mapper wants some of the HUD area to be clear and the player still wanna keep their HUD active?
@@ -245,10 +253,6 @@ Well use this controller to temporarily hide some of them
 # Grouped Wind Tunnel & Grouped Wind Tunnel Controller
 
 Since Wind Tunnel sometimes work weird when you connect several individual tunnels together, now we introduce Grouped Wind Tunnel and its controller
-
-## Killer Wall
-
-As requested, I included a new entity that can blend in with the nearby walls while maintaining its Killer Block features
 
 # Message Displayer
 
