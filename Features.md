@@ -37,3 +37,7 @@ Currently there are 4 options,
 3. Convert a booster file path into a ChroniaHelper Custom Booster
 
 4. Convert a spinner file path into a ChroniaHelper Seamless Spinner
+
+5. Convert a spikes path into a vanilla spikes
+
+6. Convert a spikes path into a ChroniaHelper Multi-featured Spikes
