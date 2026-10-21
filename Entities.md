@@ -34,6 +34,10 @@ Ported entity from SSC2024 Collab, since the entity code is close-sourced, this 
 
 Special thanks to Zbs for making the new set of sprite assets.
 
+# Bound Refill (FemtoHelper required)
+
+An extended version of Bound Refill from recent Femto Helper update as per requested, now the refill provides different directions for the mapper to utilize
+
 # Bubble Field (Customizable)
 
 Now the bubble particles can be modified! And the entity can be controlled by flags. I also fixed the entity menu in Lonn so it should be more user-friendly.
@@ -74,6 +78,10 @@ An entity that allows the player to modify counter / slider by using left or rig
 
 # Crumble Block
 
+# Crumble Block On Jump (ProgHelper required)
+
+An auto-groupping, specifically adapted for BounceHelper mechanics as per requested, -version of ProgHelper's Crumble Block On Jump
+
 # Custom Billboard
 
 A customizable billboard from 9a with skinnable color, noise textures and frame texture
@@ -103,6 +111,10 @@ A customizable dust creature, allows setting up tint color, edge color, and eye 
 # Custom Fake Wall (port from VivHelper)
 
 The ported entities are from VivHelper as per requested, along with the features VivHelper generously provided, the ported entity also includes a support for recovering when player leaves from inside, some bugfix over Loenn panels
+
+# Custom Falling Block
+
+An auto-groupping, also adapted for BounceHelper mechanics, -version of VivHelper's Custom Falling Block, as per requested
 
 # Custom Nega Block
 
