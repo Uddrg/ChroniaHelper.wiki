@@ -26,7 +26,7 @@ Find a file that's in the right mod structures in your File Explorer, like a dec
 
 Hit **Ctrl + Shift + C** to copy its path
 
-And then, get back to Loenn, and hit **Ctrl + V** to paste it, and voila, magic happens~
+And then, get back to Loenn, go to "selection" panel and hit **Ctrl + V** to paste it, and voila, magic happens~
 
 Currently there are 4 options,
 
