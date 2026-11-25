@@ -122,6 +122,10 @@ An auto-groupping, also adapted for BounceHelper mechanics, -version of VivHelpe
 
 A fully customizable jelly, allows adjusting its animation speeds and set animation paths without having to set it up in a XML file
 
+# Custom Spawn Point
+
+An extended version of vanilla Spawn Point as per requested, for QoL purposes
+
 # Custom Summit Clouds
 
 # Custom Timer
