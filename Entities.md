@@ -164,6 +164,10 @@ If enabled, player will die if they're outside the camera bounds, so don't use t
 
 A special kind of Kevin that works as a Dream Block when player is not in dream dashing state, as a Kevin when player is in Dream Dashing state
 
+# Entity Muter / Lightning Muter
+
+A memory accumulation fix version of VivHelper's entity with the same name
+
 # Entity Text Box
 
 Well, I always thought that the vanilla dialog text box seems pretty fancy, then how about let's use it and ... make it into an entity?
