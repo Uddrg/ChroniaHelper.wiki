@@ -2,17 +2,17 @@
 
 A ported alternate version from Communal Helper, based on the basic CommunalHelper's Cloudscape features, the following field is now dynamic and can be set as instead of a number, but a slider or counter name, or a math expression based on slider name:
 
-**Inner Radius, Outer Radius, **
+**Inner Radius, Outer Radius,**
 
-**Offset X, Offset Y, **
+**Offset X, Offset Y,**
 
-**Delta Offset X, Delta Offset Y, **
+**Delta Offset X, Delta Offset Y,**
 
-**Parallax X, Parallax Y, **
+**Parallax X, Parallax Y,**
 
-**Inner Rotation, **
+**Inner Rotation,**
 
-**Outer Rotation, **
+**Outer Rotation,**
 
 **Alpha**
 
