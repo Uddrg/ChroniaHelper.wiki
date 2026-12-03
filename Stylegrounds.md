@@ -1,7 +1,22 @@
 # Cloudscape Dynamic
 
 A ported alternate version from Communal Helper, based on the basic CommunalHelper's Cloudscape features, the following field is now dynamic and can be set as instead of a number, but a slider or counter name, or a math expression based on slider name:
-**Inner Radius, Outer Radius, Offset X, Offset Y, Delta Offset X, Delta Offset Y, Parallax X, Parallax Y, Inner Rotation, Outer Rotation**
+
+**Inner Radius, Outer Radius, **
+
+**Offset X, Offset Y, **
+
+**Delta Offset X, Delta Offset Y, **
+
+**Parallax X, Parallax Y, **
+
+**Inner Rotation, **
+
+**Outer Rotation, **
+
+**Alpha**
+
+And all the colors in this styleground, **supports alpha adjustments**, the original **Alpha** field became the overall alpha multiplier in this version
 
 *Currently only the most basic feature has been ported and only part of the fields are dynamic-supported, and this effect is still experimental for now, but if the feedback is not that bad, more extensions would be made in the future*
 
