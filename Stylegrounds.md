@@ -250,6 +250,40 @@ Format: `OverrideScale: a slider name or a value`
 OverrideScale: bgScale
 ```
 
+### Override Rotation Origin X/Y
+
+Override the origin point of the spinning of the parallax
+
+*WARNING: USE THIS WITH CAUTION*
+
+Format: 
+```
+OverrideRotationOriginX: a slider name or a value
+OverrideRotationOriginY: a slider name or a value
+```
+
+### Override Rotation
+
+Overriding the rotation of a certain parallax
+
+*WARNING: USE THIS WITH CAUTION*
+
+Format:
+```
+OverrideRotation: a slider name or a value (value as degree)
+```
+
+### Override Rotation Speed
+
+Overriding the rotation speed of a certain parallax
+
+*WARNING: USE THIS WITH CAUTION*
+
+Format:
+```
+OverrideRotationSpeed: a slider name or a value
+```
+
 ## Finishing Up
 
 If your meta.yaml file is written correctly, it should be looking like something like this:
